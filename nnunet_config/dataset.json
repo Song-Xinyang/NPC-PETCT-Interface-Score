@@ -1,0 +1,18 @@
+{
+    "channel_names": {
+        "0": "noNorm",
+        "1": "noNorm"
+    },
+    "channel_descriptions": {
+        "0": "CT HU clipped [-1000,2000] /1000",
+        "1": "Label-independent relative PET, log1p(PET / per-case tissue p99), max ratio 5; NOT SUV"
+    },
+    "labels": {
+        "background": 0,
+        "NPC_primary": 1
+    },
+    "numTraining": 150,
+    "file_ending": ".nii.gz",
+    "name": "Dataset901_NPC_CT_PETrel",
+    "description": "Two-channel CT and relative [18F]FDG PET primary nasopharyngeal tumour segmentation (150 visually checked and anatomically refined institutional reference scans; anatomy-only localisation without clinical outcome exposure)."
+}
